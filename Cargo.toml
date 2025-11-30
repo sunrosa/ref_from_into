@@ -1,0 +1,8 @@
+[package]
+name = "ref_from_into"
+description = "From and Into traits for references and smart pointers"
+authors = ["Ibis Sunrosa"]
+version = "0.1.1"
+edition = "2024"
+
+[dependencies]
